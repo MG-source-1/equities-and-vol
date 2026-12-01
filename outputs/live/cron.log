@@ -4342,3 +4342,45 @@ object address  : 0x10705f140
 [reconcile] Equity $91,612.72 (cash $2,711.67) → /Users/markgarcera/trading/backtester/outputs/live/equity_curve.csv
 [reconcile] Checking 0 intended orders from 2026-11-25 …
 [reconcile] All orders filled as intended.
+[rebalance] Market closed (next open 2026-11-27T09:30:00-05:00) — exiting.
+[rebalance] Market closed (next open 2026-11-27T09:30:00-05:00) — exiting.
+[reconcile] Equity $91,595.54 (cash $2,711.67) → /Users/markgarcera/trading/backtester/outputs/live/equity_curve.csv
+[reconcile] Checking 0 intended orders from 2026-11-25 …
+[reconcile] All orders filled as intended.
+[rebalance] Market closed (next open 2026-11-30T09:30:00-05:00) — exiting.
+[rebalance] Market closed (next open 2026-11-30T09:30:00-05:00) — exiting.
+[reconcile] Equity $91,849.07 (cash $2,711.67) → /Users/markgarcera/trading/backtester/outputs/live/equity_curve.csv
+[reconcile] Checking 0 intended orders from 2026-11-25 …
+[reconcile] All orders filled as intended.
+[rebalance] Market open but 95 min to the close — too early, exiting (trades in the final 45 min only).
+[rebalance] Paper account equity: $92,019.13
+[rebalance] Computing target weights …
+[fundamentals] AAPL: loaded from cache
+[fundamentals] MSFT: loaded from cache
+[fundamentals] GOOGL: loaded from cache
+[fundamentals] META: loaded from cache
+[fundamentals] NVDA: loaded from cache
+[fundamentals] AMD: loaded from cache
+[fundamentals] AVGO: loaded from cache
+[fundamentals] QCOM: loaded from cache
+[fundamentals] ORCL: loaded from cache
+[fundamentals] CRM: loaded from cache
+[fundamentals] ADBE: loaded from cache
+[fundamentals] NFLX: loaded from cache
+[fundamentals] AMZN: loaded from cache
+[fundamentals] TSLA: loaded from cache
+[fundamentals] INTC: loaded from cache
+[rebalance] Signals as of 2026-11-30  (gross exposure 0.98)
+  SELL    18 BIL   @~$91.67     ($1,650)
+  SELL    11 GOOGL @~$292.46    ($3,217)
+  BUY     10 CRM   @~$195.68    ($1,957)
+  → submitted sell 18 BIL
+  → submitted sell 11 GOOGL
+  → submitted buy 10 CRM
+[rebalance] Decision log → /Users/markgarcera/trading/backtester/outputs/live/decisions/2026-11-30.json
+[reconcile] Equity $91,979.84 (cash $5,621.37) → /Users/markgarcera/trading/backtester/outputs/live/equity_curve.csv
+[reconcile] Checking 3 intended orders from 2026-11-30 …
+  sell BIL   intended    18 filled      18  OK  fill $91.67 (+0 bps vs signal price)
+  sell GOOGL intended    11 filled      11  OK  fill $292.44 (-1 bps vs signal price)
+  buy  CRM   intended    10 filled      10  OK  fill $195.72 (+2 bps vs signal price)
+[reconcile] All orders filled as intended.

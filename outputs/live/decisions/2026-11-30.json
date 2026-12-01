@@ -1,0 +1,105 @@
+{
+  "utc_time": "2026-11-30T20:25:33.289672+00:00",
+  "equity": 92019.13,
+  "dd_guard": {
+    "flattened": false,
+    "peak_equity": 104568.77,
+    "stop_active": false
+  },
+  "targets": {
+    "as_of": "2026-11-30",
+    "weights": {
+      "AAPL": 0.04806,
+      "AMD": 0.03123,
+      "BIL": 0.78633,
+      "CRM": 0.03171,
+      "META": 0.0127,
+      "MSFT": 0.02526,
+      "NVDA": 0.04471
+    },
+    "prices": {
+      "AAPL": 356.21,
+      "ADBE": 227.8,
+      "AMD": 430.98,
+      "AMZN": 258.02,
+      "AVGO": 327.16,
+      "BIL": 91.67,
+      "CRM": 195.682,
+      "GOOGL": 292.46,
+      "INTC": 59.015,
+      "META": 632.9,
+      "MSFT": 488.545,
+      "NFLX": 61.595,
+      "NVDA": 150.2589,
+      "ORCL": 110.76,
+      "QCOM": 174.64,
+      "QQQ": 659.155,
+      "SPY": 734.11,
+      "TSLA": 413.605
+    },
+    "diag": {
+      "garp": {
+        "rebalance_date": "2026-11-30",
+        "regime_scale": 1.0,
+        "holdings": {
+          "AAPL": 0.0786,
+          "MSFT": 0.0561,
+          "NVDA": 0.0994,
+          "AMD": 0.0412,
+          "CRM": 0.0705
+        }
+      },
+      "triad": {
+        "leaders": {
+          "AAPL": 0.047,
+          "META": 0.047,
+          "AMD": 0.047
+        },
+        "stock_dips": {},
+        "index_dip": 0.0
+      },
+      "engine_gross": 0.1937,
+      "bil_sweep": 0.7863,
+      "gross": 0.98
+    }
+  },
+  "positions_before": {
+    "AAPL": 9.0,
+    "AMD": 7.0,
+    "BIL": 807.0,
+    "CRM": 4.0,
+    "GOOGL": 11.0,
+    "MSFT": 4.0,
+    "NVDA": 21.0
+  },
+  "orders": [
+    {
+      "symbol": "BIL",
+      "side": "sell",
+      "qty": 18,
+      "ref_price": 91.67,
+      "est_value": 1650.06,
+      "target_qty": 789,
+      "order_id": "7de4789d-3621-4c02-826d-fdba577a170d"
+    },
+    {
+      "symbol": "GOOGL",
+      "side": "sell",
+      "qty": 11,
+      "ref_price": 292.46,
+      "est_value": 3217.06,
+      "target_qty": 0,
+      "order_id": "c73c2ded-151a-45e4-9da3-4f1a5b29450d"
+    },
+    {
+      "symbol": "CRM",
+      "side": "buy",
+      "qty": 10,
+      "ref_price": 195.68,
+      "est_value": 1956.82,
+      "target_qty": 14,
+      "order_id": "dad2cc7e-93a0-4f38-a823-7287e72e19dd"
+    }
+  ],
+  "executed": true
+}
