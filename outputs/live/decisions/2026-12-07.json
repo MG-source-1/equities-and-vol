@@ -1,0 +1,123 @@
+{
+  "utc_time": "2026-12-07T20:25:33.930299+00:00",
+  "equity": 90821.65,
+  "dd_guard": {
+    "flattened": false,
+    "peak_equity": 104568.77,
+    "stop_active": false
+  },
+  "targets": {
+    "as_of": "2026-12-07",
+    "weights": {
+      "AAPL": 0.05068,
+      "AMD": 0.03347,
+      "BIL": 0.76457,
+      "CRM": 0.0452,
+      "META": 0.01453,
+      "MSFT": 0.02582,
+      "NVDA": 0.04572
+    },
+    "prices": {
+      "AAPL": 348.25,
+      "ADBE": 216.13,
+      "AMD": 426.61,
+      "AMZN": 254.71,
+      "AVGO": 309.145,
+      "BIL": 91.445,
+      "CRM": 180.225,
+      "GOOGL": 287.9513,
+      "INTC": 55.4669,
+      "META": 650.675,
+      "MSFT": 455.295,
+      "NFLX": 59.365,
+      "NVDA": 130.1805,
+      "ORCL": 93.885,
+      "QCOM": 156.13,
+      "QQQ": 642.97,
+      "SPY": 720.02,
+      "TSLA": 369.65
+    },
+    "diag": {
+      "garp": {
+        "rebalance_date": "2026-11-30",
+        "regime_scale": 1.0,
+        "holdings": {
+          "AAPL": 0.0803,
+          "MSFT": 0.0574,
+          "NVDA": 0.1016,
+          "AMD": 0.0421,
+          "CRM": 0.1004
+        }
+      },
+      "triad": {
+        "leaders": {
+          "AAPL": 0.0538,
+          "META": 0.0538,
+          "AMD": 0.0538
+        },
+        "stock_dips": {},
+        "index_dip": 0.0
+      },
+      "engine_gross": 0.2154,
+      "bil_sweep": 0.7646,
+      "gross": 0.98
+    }
+  },
+  "positions_before": {
+    "AAPL": 20.0,
+    "AMD": 7.0,
+    "BIL": 681.0,
+    "CRM": 22.0,
+    "MSFT": 10.0,
+    "NVDA": 21.0,
+    "TSLA": 6.0
+  },
+  "orders": [
+    {
+      "symbol": "AAPL",
+      "side": "sell",
+      "qty": 7,
+      "ref_price": 348.25,
+      "est_value": 2437.75,
+      "target_qty": 13,
+      "order_id": "50a7192c-c4b7-4a65-924d-63c7230d81c4"
+    },
+    {
+      "symbol": "MSFT",
+      "side": "sell",
+      "qty": 5,
+      "ref_price": 455.3,
+      "est_value": 2276.47,
+      "target_qty": 5,
+      "order_id": "165de25b-fc63-4830-bd9d-49f58be8aefb"
+    },
+    {
+      "symbol": "TSLA",
+      "side": "sell",
+      "qty": 6,
+      "ref_price": 369.65,
+      "est_value": 2217.9,
+      "target_qty": 0,
+      "order_id": "d078fedf-d5fc-4297-887f-19f15b916598"
+    },
+    {
+      "symbol": "BIL",
+      "side": "buy",
+      "qty": 78,
+      "ref_price": 91.44,
+      "est_value": 7132.71,
+      "target_qty": 759,
+      "order_id": "2c261c5d-64e8-4303-8481-caf7aebcfad7"
+    },
+    {
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 10,
+      "ref_price": 130.18,
+      "est_value": 1301.8,
+      "target_qty": 31,
+      "order_id": "883c5f91-640c-46d2-8c6f-62ccd07e841a"
+    }
+  ],
+  "executed": true
+}
