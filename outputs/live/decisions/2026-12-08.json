@@ -1,0 +1,86 @@
+{
+  "utc_time": "2026-12-08T20:25:30.603192+00:00",
+  "equity": 91002.58,
+  "dd_guard": {
+    "flattened": false,
+    "peak_equity": 104568.77,
+    "stop_active": false
+  },
+  "targets": {
+    "as_of": "2026-12-08",
+    "weights": {
+      "AAPL": 0.05258,
+      "AMD": 0.03526,
+      "BIL": 0.75842,
+      "CRM": 0.04552,
+      "META": 0.01619,
+      "MSFT": 0.026,
+      "NVDA": 0.04604
+    },
+    "prices": {
+      "AAPL": 352.985,
+      "ADBE": 220.48,
+      "AMD": 418.2499,
+      "AMZN": 260.12,
+      "AVGO": 311.08,
+      "BIL": 91.46,
+      "CRM": 183.035,
+      "GOOGL": 285.61,
+      "INTC": 55.155,
+      "META": 662.81,
+      "MSFT": 476.9,
+      "NFLX": 59.595,
+      "NVDA": 130.2586,
+      "ORCL": 97.14,
+      "QCOM": 157.26,
+      "QQQ": 650.065,
+      "SPY": 724.75,
+      "TSLA": 365.8108
+    },
+    "diag": {
+      "garp": {
+        "rebalance_date": "2026-11-30",
+        "regime_scale": 1.0,
+        "holdings": {
+          "AAPL": 0.0809,
+          "MSFT": 0.0578,
+          "NVDA": 0.1023,
+          "AMD": 0.0424,
+          "CRM": 0.1011
+        }
+      },
+      "triad": {
+        "leaders": {
+          "AAPL": 0.0599,
+          "META": 0.0599,
+          "AMD": 0.0599
+        },
+        "stock_dips": {},
+        "index_dip": 0.0
+      },
+      "engine_gross": 0.2216,
+      "bil_sweep": 0.7584,
+      "gross": 0.98
+    }
+  },
+  "positions_before": {
+    "AAPL": 13.0,
+    "AMD": 7.0,
+    "BIL": 759.0,
+    "CRM": 22.0,
+    "MSFT": 5.0,
+    "NVDA": 31.0
+  },
+  "orders": [
+    {
+      "symbol": "META",
+      "side": "buy",
+      "qty": 2,
+      "ref_price": 662.81,
+      "est_value": 1325.62,
+      "target_qty": 2,
+      "order_id": "cac59c15-a451-479b-9720-38314c5a8acd"
+    }
+  ],
+  "executed": true
+}
