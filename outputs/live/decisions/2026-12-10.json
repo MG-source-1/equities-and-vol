@@ -1,0 +1,120 @@
+{
+  "utc_time": "2026-12-10T20:25:32.651206+00:00",
+  "equity": 90075.61,
+  "dd_guard": {
+    "flattened": false,
+    "peak_equity": 104568.77,
+    "stop_active": false
+  },
+  "targets": {
+    "as_of": "2026-12-10",
+    "weights": {
+      "AAPL": 0.08139,
+      "AMD": 0.03591,
+      "AMZN": 0.02813,
+      "BIL": 0.67186,
+      "CRM": 0.04561,
+      "META": 0.04492,
+      "MSFT": 0.02605,
+      "NVDA": 0.04613
+    },
+    "prices": {
+      "AAPL": 341.485,
+      "ADBE": 201.9,
+      "AMD": 413.26,
+      "AMZN": 249.48,
+      "AVGO": 324.2,
+      "BIL": 91.475,
+      "CRM": 169.15,
+      "GOOGL": 270.625,
+      "INTC": 54.12,
+      "META": 644.83,
+      "MSFT": 441.88,
+      "NFLX": 59.95,
+      "NVDA": 126.42,
+      "ORCL": 96.8,
+      "QCOM": 154.34,
+      "QQQ": 633.7606,
+      "SPY": 704.3,
+      "TSLA": 345.87
+    },
+    "diag": {
+      "garp": {
+        "rebalance_date": "2026-11-30",
+        "regime_scale": 1.0,
+        "holdings": {
+          "AAPL": 0.081,
+          "MSFT": 0.0579,
+          "NVDA": 0.1025,
+          "AMD": 0.0425,
+          "CRM": 0.1013
+        }
+      },
+      "triad": {
+        "leaders": {
+          "AAPL": 0.0622,
+          "META": 0.0622,
+          "AMD": 0.0622
+        },
+        "stock_dips": {
+          "AAPL": 0.25,
+          "META": 0.25,
+          "AMZN": 0.25
+        },
+        "index_dip": 0.0
+      },
+      "engine_gross": 0.3081,
+      "bil_sweep": 0.6719,
+      "gross": 0.98
+    }
+  },
+  "positions_before": {
+    "AAPL": 13.0,
+    "AMD": 7.0,
+    "AMZN": 10.0,
+    "BIL": 696.0,
+    "CRM": 22.0,
+    "META": 2.0,
+    "MSFT": 10.0,
+    "NVDA": 31.0
+  },
+  "orders": [
+    {
+      "symbol": "BIL",
+      "side": "sell",
+      "qty": 35,
+      "ref_price": 91.47,
+      "est_value": 3201.62,
+      "target_qty": 661,
+      "order_id": "452164ff-3870-4ab5-8817-a4ab78d6b756"
+    },
+    {
+      "symbol": "MSFT",
+      "side": "sell",
+      "qty": 5,
+      "ref_price": 441.88,
+      "est_value": 2209.4,
+      "target_qty": 5,
+      "order_id": "f5b0b1e7-85ef-4674-b6b6-74995af5b48b"
+    },
+    {
+      "symbol": "AAPL",
+      "side": "buy",
+      "qty": 8,
+      "ref_price": 341.49,
+      "est_value": 2731.88,
+      "target_qty": 21,
+      "order_id": "f2208d0c-5b3f-4591-8c89-33e11639ca2b"
+    },
+    {
+      "symbol": "META",
+      "side": "buy",
+      "qty": 4,
+      "ref_price": 644.83,
+      "est_value": 2579.32,
+      "target_qty": 6,
+      "order_id": "95fb2715-9dc2-4fa6-8c62-9e4a63724842"
+    }
+  ],
+  "executed": true
+}
