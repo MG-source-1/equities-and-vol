@@ -1,0 +1,101 @@
+{
+  "utc_time": "2026-12-11T20:26:46.748511+00:00",
+  "equity": 90250.72,
+  "dd_guard": {
+    "flattened": false,
+    "peak_equity": 104568.77,
+    "stop_active": false
+  },
+  "targets": {
+    "as_of": "2026-12-11",
+    "weights": {
+      "AAPL": 0.07845,
+      "AMD": 0.03429,
+      "AMZN": 0.02813,
+      "BIL": 0.70871,
+      "CRM": 0.04214,
+      "META": 0.01663,
+      "MSFT": 0.02407,
+      "NVDA": 0.04758
+    },
+    "prices": {
+      "AAPL": 339.4717,
+      "ADBE": 207.6099,
+      "AMD": 414.7,
+      "AMZN": 252.3233,
+      "AVGO": 346.21,
+      "BIL": 91.5,
+      "CRM": 164.94,
+      "GOOGL": 268.23,
+      "INTC": 54.26,
+      "META": 682.3775,
+      "MSFT": 441.06,
+      "NFLX": 61.69,
+      "NVDA": 127.831,
+      "ORCL": 96.875,
+      "QCOM": 155.26,
+      "QQQ": 639.5,
+      "SPY": 705.73,
+      "TSLA": 349.08
+    },
+    "diag": {
+      "garp": {
+        "rebalance_date": "2026-11-30",
+        "regime_scale": 1.0,
+        "holdings": {
+          "AAPL": 0.0749,
+          "MSFT": 0.0535,
+          "NVDA": 0.1057,
+          "AMD": 0.0392,
+          "CRM": 0.0937
+        }
+      },
+      "triad": {
+        "leaders": {
+          "AAPL": 0.0616,
+          "META": 0.0616,
+          "AMD": 0.0616
+        },
+        "stock_dips": {
+          "AAPL": 0.25,
+          "AMZN": 0.25
+        },
+        "index_dip": 0.0
+      },
+      "engine_gross": 0.2713,
+      "bil_sweep": 0.7087,
+      "gross": 0.98
+    }
+  },
+  "positions_before": {
+    "AAPL": 21.0,
+    "AMD": 7.0,
+    "AMZN": 10.0,
+    "BIL": 661.0,
+    "CRM": 22.0,
+    "META": 6.0,
+    "MSFT": 5.0,
+    "NVDA": 31.0
+  },
+  "orders": [
+    {
+      "symbol": "META",
+      "side": "sell",
+      "qty": 4,
+      "ref_price": 682.38,
+      "est_value": 2729.51,
+      "target_qty": 2,
+      "order_id": "7b88d6ad-e3f0-4763-ac94-cdd60b1235ff"
+    },
+    {
+      "symbol": "BIL",
+      "side": "buy",
+      "qty": 38,
+      "ref_price": 91.5,
+      "est_value": 3477.0,
+      "target_qty": 699,
+      "order_id": "897cd394-3f8f-4e82-8cc7-d9ac319cf26a"
+    }
+  ],
+  "executed": true
+}
