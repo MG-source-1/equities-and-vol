@@ -4679,3 +4679,32 @@ object address  : 0x10705f140
 [reconcile] Equity $89,868.39 (cash $2,576.59) → /Users/markgarcera/trading/backtester/outputs/live/equity_curve.csv
 [reconcile] Checking 0 intended orders from 2026-12-14 …
 [reconcile] All orders filled as intended.
+[rebalance] Market open but 95 min to the close — too early, exiting (trades in the final 45 min only).
+[rebalance] Paper account equity: $89,689.48
+[rebalance] Computing target weights …
+[fundamentals] AAPL: loaded from cache
+[fundamentals] MSFT: loaded from cache
+[fundamentals] GOOGL: loaded from cache
+[fundamentals] META: loaded from cache
+[fundamentals] NVDA: loaded from cache
+[fundamentals] AMD: loaded from cache
+[fundamentals] AVGO: loaded from cache
+[fundamentals] QCOM: loaded from cache
+[fundamentals] ORCL: loaded from cache
+[fundamentals] CRM: loaded from cache
+[fundamentals] ADBE: loaded from cache
+[fundamentals] NFLX: loaded from cache
+[fundamentals] AMZN: loaded from cache
+[fundamentals] TSLA: loaded from cache
+[fundamentals] INTC: loaded from cache
+[rebalance] Signals as of 2026-12-15  (gross exposure 0.98)
+  SELL     8 AAPL  @~$329.77    ($2,638)
+  BUY      4 META  @~$663.70    ($2,655)
+  → submitted sell 8 AAPL
+  → submitted buy 4 META
+[rebalance] Decision log → /Users/markgarcera/trading/backtester/outputs/live/decisions/2026-12-15.json
+[reconcile] Equity $89,524.41 (cash $2,557.84) → /Users/markgarcera/trading/backtester/outputs/live/equity_curve.csv
+[reconcile] Checking 2 intended orders from 2026-12-15 …
+  sell AAPL  intended     8 filled       8  OK  fill $329.75 (-1 bps vs signal price)
+  buy  META  intended     4 filled       4  OK  fill $664.18 (+7 bps vs signal price)
+[reconcile] All orders filled as intended.
