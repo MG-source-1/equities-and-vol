@@ -4708,3 +4708,38 @@ object address  : 0x10705f140
   sell AAPL  intended     8 filled       8  OK  fill $329.75 (-1 bps vs signal price)
   buy  META  intended     4 filled       4  OK  fill $664.18 (+7 bps vs signal price)
 [reconcile] All orders filled as intended.
+[rebalance] Market open but 95 min to the close — too early, exiting (trades in the final 45 min only).
+[rebalance] Paper account equity: $89,967.48
+[rebalance] Computing target weights …
+[fundamentals] AAPL: loaded from cache
+[fundamentals] MSFT: loaded from cache
+[fundamentals] GOOGL: loaded from cache
+[fundamentals] META: loaded from cache
+[fundamentals] NVDA: loaded from cache
+[fundamentals] AMD: loaded from cache
+[fundamentals] AVGO: loaded from cache
+[fundamentals] QCOM: loaded from cache
+[fundamentals] ORCL: loaded from cache
+[fundamentals] CRM: loaded from cache
+[fundamentals] ADBE: loaded from cache
+[fundamentals] NFLX: loaded from cache
+[fundamentals] AMZN: loaded from cache
+[fundamentals] TSLA: loaded from cache
+[fundamentals] INTC: loaded from cache
+[rebalance] Signals as of 2026-12-16  (gross exposure 0.98)
+  SELL    10 AMZN  @~$249.80    ($2,498)
+  SELL     4 META  @~$678.11    ($2,712)
+  BUY      8 AAPL  @~$327.09    ($2,617)
+  BUY     27 BIL   @~$91.54     ($2,472)
+  → submitted sell 10 AMZN
+  → submitted sell 4 META
+  → submitted buy 8 AAPL
+  → submitted buy 27 BIL
+[rebalance] Decision log → /Users/markgarcera/trading/backtester/outputs/live/decisions/2026-12-16.json
+[reconcile] Equity $90,003.41 (cash $2,678.65) → /Users/markgarcera/trading/backtester/outputs/live/equity_curve.csv
+[reconcile] Checking 4 intended orders from 2026-12-16 …
+  sell AMZN  intended    10 filled      10  OK  fill $249.73 (-3 bps vs signal price)
+  sell META  intended     4 filled       4  OK  fill $677.87 (-4 bps vs signal price)
+  buy  AAPL  intended     8 filled       8  OK  fill $327.04 (-2 bps vs signal price)
+  buy  BIL   intended    27 filled      27  OK  fill $91.54 (+0 bps vs signal price)
+[reconcile] All orders filled as intended.
